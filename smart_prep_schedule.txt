@@ -1,0 +1,110 @@
+
+════════════════════════════════════════════════════════════
+  🧠 SMART MODE — Personalized Weekly Prep Schedule
+════════════════════════════════════════════════════════════
+Based on your match score of 32.9% for data_analyst_intern.txt
+Schedule start: Tuesday, April 28 2026
+
+STATUS: Significant gaps exist. Start with core skills and apply in 4–6 weeks.
+
+─── WEEK-BY-WEEK PLAN ───
+
+📅 WEEK 1  (Apr 28 – May 04)
+   ❌ Missing: cv
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using cv
+   ❌ Missing: data preprocessing
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using data preprocessing
+
+📅 WEEK 2  (May 05 – May 11)
+   ❌ Missing: excel
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using excel
+   ❌ Missing: power bi
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using power bi
+
+📅 WEEK 3  (May 12 – May 18)
+   ❌ Missing: seaborn
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using seaborn
+   ❌ Missing: tableau
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using tableau
+
+📅 WEEK 4  (May 19 – May 25)
+   ⚠️ Weak: communication
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using communication
+   ⚠️ Weak: data visualization
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using data visualization
+
+📅 FINAL WEEK  (May 26 onward)
+   → Mock interview: answer 5 technical + 3 behavioral questions aloud
+   → Update GitHub README on your top 2 projects
+   → Prepare 3 questions to ask the interviewer
+   → Research the company's latest products/news
+
+─── DAILY MICRO-HABITS (15 min/day) ───
+   • Morning: Review 1 ML concept from your KB notes
+   • Afternoon: Solve 1 Python/SQL problem on HackerRank
+   • Evening: Read 1 paragraph of company engineering blog
+
+
+
+════════════════════════════════════════════════════════════
+  🧠 SMART MODE — Personalized Weekly Prep Schedule
+════════════════════════════════════════════════════════════
+Based on your match score of 34.2% for junior_ai_engineer.txt
+Schedule start: Tuesday, April 28 2026
+
+STATUS: Significant gaps exist. Start with core skills and apply in 4–6 weeks.
+
+─── WEEK-BY-WEEK PLAN ───
+
+📅 WEEK 1  (Apr 28 – May 04)
+   ❌ Missing: api
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using api
+   ❌ Missing: classification
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using classification
+
+📅 WEEK 2  (May 05 – May 11)
+   ❌ Missing: data preprocessing
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using data preprocessing
+   ❌ Missing: deep learning
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using deep learning
+
+📅 WEEK 3  (May 12 – May 18)
+   ❌ Missing: fastapi
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using fastapi
+   ❌ Missing: feature engineering
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using feature engineering
+
+📅 WEEK 4  (May 19 – May 25)
+   ❌ Missing: flask
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using flask
+   ❌ Missing: prompt engineering
+   → Daily goal: 45 min study + 1 practice exercise
+   → End-of-week goal: Add 1 project bullet to resume using prompt engineering
+
+📅 FINAL WEEK  (May 26 onward)
+   → Mock interview: answer 5 technical + 3 behavioral questions aloud
+   → Update GitHub README on your top 2 projects
+   → Prepare 3 questions to ask the interviewer
+   → Research the company's latest products/news
+
+─── DAILY MICRO-HABITS (15 min/day) ───
+   • Morning: Review 1 ML concept from your KB notes
+   • Afternoon: Solve 1 Python/SQL problem on HackerRank
+   • Evening: Read 1 paragraph of company engineering blog
+
+

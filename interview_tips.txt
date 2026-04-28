@@ -1,0 +1,100 @@
+KNOWLEDGE BASE: Interview Preparation Guide
+Source: Career Services Slides + Job Fair Handout
+Last Updated: April 2026
+
+=== THE STAR METHOD (Behavioral Questions) ===
+
+STAR = Situation, Task, Action, Result
+
+Use STAR to answer "Tell me about a time when..." questions:
+- SITUATION: Set the context. Where were you? What was happening?
+- TASK: What was your responsibility or challenge?
+- ACTION: What specific steps did YOU take? (Use "I", not "we")
+- RESULT: What was the measurable outcome? What did you learn?
+
+STAR Example:
+Q: "Tell me about a time you solved a difficult problem."
+A: "In my DB Systems course (S), we had to design a library system (T).
+    I restructured the schema three times to eliminate redundancy (A).
+    Final design passed all test queries and received 95% marks (R)."
+
+=== COMMON BEHAVIORAL QUESTIONS ===
+
+1. Tell me about yourself. (Keep it 90 seconds: education → skills → why this role)
+2. Why are you interested in this role / company?
+3. Describe your best project. Walk me through it.
+4. What is your greatest strength? (Be specific, give example)
+5. What is your greatest weakness? (Show self-awareness + improvement steps)
+6. Tell me about a time you worked in a team. What was your role?
+7. Describe a situation where you had to meet a tight deadline.
+8. How do you handle criticism or feedback?
+9. Where do you see yourself in 3-5 years?
+10. Why should we hire you over other candidates?
+
+=== HOW TO EXPLAIN YOUR PROJECTS ===
+
+Framework for explaining any project in an interview:
+1. PROBLEM: What problem were you solving?
+2. APPROACH: What technology/method did you choose and why?
+3. CHALLENGES: What difficulties did you face?
+4. SOLUTION: How did you overcome them?
+5. OUTCOME: What was the final result? Metrics if possible.
+6. LEARNING: What did you learn from this?
+
+Tip: Practice explaining each project in under 2 minutes.
+Tip: Always mention GitHub link and any documentation you wrote.
+Tip: Quantify results where possible (e.g., "reduced processing time by 40%")
+
+=== TECHNICAL INTERVIEW TIPS ===
+
+BEFORE THE INTERVIEW:
+- Research the company: products, tech stack, recent news
+- Review the JD carefully and map your skills to each requirement
+- Prepare 2-3 questions to ask the interviewer
+- Test your code setup / IDE if it's a coding test
+- Sleep well and prepare your setup (for online interviews)
+
+DURING THE INTERVIEW:
+- Think aloud: explain your reasoning as you code or answer
+- Ask clarifying questions before jumping to solutions
+- Start with brute force, then optimize
+- If stuck, say "Let me think about this differently..." instead of going silent
+- Be honest: "I haven't used X directly but I'm familiar with the concept..."
+
+COMMON MISTAKES TO AVOID:
+- Don't memorize answers — understand and adapt
+- Don't badmouth previous professors, teammates, or colleges
+- Don't undersell yourself ("I only know basic Python") — be confident
+- Don't forget to ask about next steps at the end
+
+=== SALARY / STIPEND NEGOTIATION ===
+
+Research market rates first (Rozee, LinkedIn, Glassdoor).
+For interns: focus on learning opportunity, certificate, mentorship.
+It's okay to ask: "Is there flexibility in the stipend based on skills?"
+
+=== BODY LANGUAGE & FIRST IMPRESSIONS ===
+
+- Firm handshake or confident nod (online: smile, sit upright)
+- Maintain eye contact (look at camera for online)
+- Don't fold arms — open posture shows confidence
+- Dress one level above the company culture
+- Arrive / log in 5-10 minutes early
+
+=== QUESTIONS TO ASK THE INTERVIEWER ===
+
+Good questions show genuine interest:
+1. What does a typical day look like for this role?
+2. What tools and technologies does the team use most?
+3. What does success look like for an intern in the first 3 months?
+4. What are the biggest challenges the team is currently facing?
+5. Is there an opportunity to continue after the internship?
+
+=== ONLINE INTERVIEW CHECKLIST ===
+[ ] Test camera and microphone 30 minutes before
+[ ] Stable internet — use ethernet if possible
+[ ] Quiet, well-lit background
+[ ] Close unnecessary browser tabs
+[ ] Have your resume, GitHub, and projects open and ready
+[ ] Water nearby
+[ ] Backup phone data ready in case of connection issues

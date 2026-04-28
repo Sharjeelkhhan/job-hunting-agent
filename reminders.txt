@@ -1,0 +1,29 @@
+
+════════════════════════════════════════════════════════════
+  SMART REMINDERS — CareerCompass Agent
+════════════════════════════════════════════════════════════
+Generated on: Tuesday, April 28 2026
+
+🟡 THIS WEEK
+──────────────────────────────────────────────────
+[APP-001] 📋 INTERVIEW — Junior AI Engineer Intern @ NexaCore Technologies
+         Date: 2026-05-03  |  Action: Revise Python OOP, ML basics, prepare project walkthroughs
+
+[APP-002] 📧 FOLLOW-UP — Data Analyst Intern @ Insightful Analytics Co.
+         Date: 2026-05-05  |  Send a polite follow-up email.
+
+[APP-003] ⏳ PENDING APPLICATION — ML Research Intern @ DataBridge Pvt. Ltd.
+         Action: Tailor resume and submit application. (Complete ML course module, tailor resume, then apply)
+
+🟢 UPCOMING
+──────────────────────────────────────────────────
+[APP-001] 📧 FOLLOW-UP — Junior AI Engineer Intern @ NexaCore Technologies
+         Date: 2026-05-06  |  Send a polite follow-up email.
+
+
+─── APPLICATION DASHBOARD ───
+   Applied                   ■ (1)
+   Interview Scheduled       ■ (1)
+   Not Applied               ■ (1)
+
+   Total tracked: 3 applications

@@ -1,0 +1,68 @@
+AHMED RAZA
+Rawalpindi, Pakistan | ahmed.raza.dev@gmail.com | github.com/ahmedraza-dev | +92-300-1234567
+LinkedIn: linkedin.com/in/ahmedraza-dev
+
+--- OBJECTIVE ---
+Motivated Computer Science student seeking an internship in AI/Data field to apply my Python and
+problem solving skills in a real-world environment. Eager to learn and contribute to team goals.
+
+--- EDUCATION ---
+Bachelor of Science in Computer Science
+FAST National University, Islamabad | 2023 - 2027 (Expected)
+CGPA: 3.1 / 4.0
+Relevant Courses: Data Structures, OOP in Python, Database Systems, Introduction to AI, Statistics
+
+--- SKILLS ---
+PROGRAMMING:
+- Python (proficient): scripts, automation, file handling, OOP concepts
+- SQL (basic knowledge): SELECT queries, WHERE clauses, basic JOINs
+- HTML / CSS (familiar with): built basic web pages in coursework
+
+DATA & TOOLS:
+- Jupyter Notebook: used in AI coursework for data exploration
+- pandas (familiar with): basic dataframe operations from course projects
+- numpy (basic knowledge): array operations in lab work
+- GitHub / Git: version control for all academic projects
+
+SOFT SKILLS:
+- Communication: led group presentations in 3 courses
+- Problem solving: competitive programming participation (HackerRank, solved 40+ problems)
+- Teamwork: active member of university CS Society
+
+--- PROJECTS ---
+
+1. SMART CALCULATOR APP (Python)
+   - Built a command-line calculator with history tracking and expression parsing
+   - Used OOP with classes for different operation modes
+   - Published on GitHub with README documentation
+   - Technologies: Python, OOP, GitHub
+
+2. STUDENT GRADE DATA ANALYSIS SCRIPT (Python + pandas)
+   - Analyzed CSV file of 200 student grades to find class averages and top performers
+   - Generated basic statistics: mean, median, pass/fail counts
+   - Created a simple bar chart using matplotlib
+   - Technologies: Python, pandas, matplotlib (basic data visualization), Jupyter
+
+3. LIBRARY MANAGEMENT DATABASE (SQL + Python)
+   - Designed a database schema with 4 tables (Students, Books, Members, Loans)
+   - Wrote SQL queries to track book checkouts and returns
+   - Used Python to connect to SQLite database
+   - Technologies: Python, SQL, SQLite
+
+4. COURSE REGISTRATION SYSTEM (OOP Python)
+   - Simulated a university course registration system using classes
+   - Implemented student enrollment, capacity limits, and conflict detection
+   - Technologies: Python OOP, file I/O
+
+--- CERTIFICATIONS ---
+- Python for Everybody - Coursera (In Progress)
+- SQL Basics - HackerRank Badge (Achieved)
+- Introduction to Machine Learning - Coursera (In Progress)
+
+--- ACTIVITIES ---
+- FAST CS Society Member: organized coding events and workshops
+- HackerRank Competitor: 40+ problems solved (Python domain)
+- Volunteer at university tech fair 2025
+
+--- REFERENCES ---
+Available on request.

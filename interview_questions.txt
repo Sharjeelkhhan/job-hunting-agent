@@ -1,0 +1,295 @@
+
+════════════════════════════════════════════════════════════
+  INTERVIEW QUESTIONS — data_analyst_intern.txt
+════════════════════════════════════════════════════════════
+TECHNICAL QUESTIONS (from JD skills):
+
+   [COMMUNICATION]
+   Q1: Explain communication in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used communication.
+   Q3: What are common mistakes beginners make with communication?
+
+   [CV]
+   Q1: Explain cv in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used cv.
+   Q3: What are common mistakes beginners make with cv?
+
+   [DATA PREPROCESSING]
+   Q1: Explain data preprocessing in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used data preprocessing.
+   Q3: What are common mistakes beginners make with data preprocessing?
+
+   [DATA VISUALIZATION]
+   Q1: Explain data visualization in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used data visualization.
+   Q3: What are common mistakes beginners make with data visualization?
+
+   [DATABASE]
+   Q1: Explain database in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used database.
+   Q3: What are common mistakes beginners make with database?
+
+   [EXCEL]
+   Q1: Explain excel in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used excel.
+   Q3: What are common mistakes beginners make with excel?
+
+   [JUPYTER]
+   Q1: Explain jupyter in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used jupyter.
+   Q3: What are common mistakes beginners make with jupyter?
+
+   [MATPLOTLIB]
+   Q1: Explain matplotlib in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used matplotlib.
+   Q3: What are common mistakes beginners make with matplotlib?
+
+   [NUMPY]
+   Q1: Explain numpy in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used numpy.
+   Q3: What are common mistakes beginners make with numpy?
+
+   [PANDAS]
+   Q1: Explain pandas in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used pandas.
+   Q3: What are common mistakes beginners make with pandas?
+
+   [POWER BI]
+   Q1: Explain power bi in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used power bi.
+   Q3: What are common mistakes beginners make with power bi?
+
+   [PROBLEM SOLVING]
+   Q1: Explain problem solving in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used problem solving.
+   Q3: What are common mistakes beginners make with problem solving?
+
+   [PYTHON]
+   Q1: Explain python in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used python.
+   Q3: What are common mistakes beginners make with python?
+
+   [SEABORN]
+   Q1: Explain seaborn in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used seaborn.
+   Q3: What are common mistakes beginners make with seaborn?
+
+   [SQL]
+   Q1: Explain sql in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used sql.
+   Q3: What are common mistakes beginners make with sql?
+
+   [STATISTICS]
+   Q1: Explain statistics in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used statistics.
+   Q3: What are common mistakes beginners make with statistics?
+
+   [TABLEAU]
+   Q1: Explain tableau in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used tableau.
+   Q3: What are common mistakes beginners make with tableau?
+
+
+HR / BEHAVIORAL QUESTIONS:
+   • Tell me about yourself. (Keep it under 90 seconds — education, skills, motivation.)
+   • Why are you interested in this specific role and company?
+   • Describe your most impressive project. Walk me through the problem, your approach, and results.
+   • What is your greatest strength? Give a specific example.
+   • What is your greatest weakness? What are you doing to improve it?
+   • Describe a time you worked under pressure or a tight deadline.
+   • Tell me about a time you collaborated with a team. What was your role?
+   • Where do you see yourself in 3 years?
+   • Why should we select you over other candidates?
+   • What questions do you have for us?
+
+
+KNOWLEDGE BASE–INSPIRED QUESTIONS:
+(Generated from your course slides and interview notes)
+
+   From interview_tips.txt:
+   Q: How would you explain this concept in an interview: 'KNOWLEDGE BASE: Interview Preparation Guide...'
+   Q: How would you explain this concept in an interview: 'Source: Career Services Slides + Job Fair Handout...'
+   Q: How would you explain this concept in an interview: 'Use STAR to answer "Tell me about a time when..." questions:...'
+   Q: How would you explain this concept in an interview: 'SITUATION: Set the context. Where were you? What was happening?...'
+   Q: How would you explain this concept in an interview: 'TASK: What was your responsibility or challenge?...'
+
+   From ml_basics.txt:
+   Q: How would you explain this concept in an interview: 'Source: Agentic AI Course Slides + Self Notes...'
+   Q: How would you explain this concept in an interview: 'Model is trained on labeled data (input-output pairs)...'
+   Q: How would you explain this concept in an interview: 'Goal: learn a mapping from inputs to outputs...'
+   Q: How would you explain this concept in an interview: 'Examples: email spam detection, house price prediction, image classification...'
+   Q: How would you explain this concept in an interview: 'Common algorithms: Linear Regression, Logistic Regression, Decision Trees, SVM, ...'
+
+
+INTERVIEW ANSWER HINTS (from KB):
+   💡 Use the STAR method (Situation, Task, Action, Result) for behavioral questions.
+      Practice one STAR story per project you want to highlight.
+   💡 If asked about overfitting: mention the bias-variance tradeoff — shows depth.
+   💡 Mentioning cross-validation (k-fold) in any ML question signals solid fundamentals.
+
+
+
+════════════════════════════════════════════════════════════
+  INTERVIEW QUESTIONS — junior_ai_engineer.txt
+════════════════════════════════════════════════════════════
+TECHNICAL QUESTIONS (from JD skills):
+
+   [API]
+   Q1: Explain api in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used api.
+   Q3: What are common mistakes beginners make with api?
+
+   [CLASSIFICATION]
+   Q1: Explain classification in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used classification.
+   Q3: What are common mistakes beginners make with classification?
+
+   [COMMUNICATION]
+   Q1: Explain communication in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used communication.
+   Q3: What are common mistakes beginners make with communication?
+
+   [DATA PREPROCESSING]
+   Q1: Explain data preprocessing in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used data preprocessing.
+   Q3: What are common mistakes beginners make with data preprocessing?
+
+   [DATABASE]
+   Q1: Explain database in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used database.
+   Q3: What are common mistakes beginners make with database?
+
+   [DEEP LEARNING]
+   Q1: Explain deep learning in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used deep learning.
+   Q3: What are common mistakes beginners make with deep learning?
+
+   [FASTAPI]
+   Q1: Explain fastapi in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used fastapi.
+   Q3: What are common mistakes beginners make with fastapi?
+
+   [FEATURE ENGINEERING]
+   Q1: Explain feature engineering in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used feature engineering.
+   Q3: What are common mistakes beginners make with feature engineering?
+
+   [FLASK]
+   Q1: Explain flask in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used flask.
+   Q3: What are common mistakes beginners make with flask?
+
+   [GIT]
+   Q1: Explain git in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used git.
+   Q3: What are common mistakes beginners make with git?
+
+   [GITHUB]
+   Q1: Explain github in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used github.
+   Q3: What are common mistakes beginners make with github?
+
+   [JUPYTER]
+   Q1: Explain jupyter in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used jupyter.
+   Q3: What are common mistakes beginners make with jupyter?
+
+   [LLM]
+   Q1: Explain llm in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used llm.
+   Q3: What are common mistakes beginners make with llm?
+
+   [MACHINE LEARNING]
+   Q1: Explain machine learning in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used machine learning.
+   Q3: What are common mistakes beginners make with machine learning?
+
+   [NUMPY]
+   Q1: Explain numpy in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used numpy.
+   Q3: What are common mistakes beginners make with numpy?
+
+   [OOP]
+   Q1: Explain oop in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used oop.
+   Q3: What are common mistakes beginners make with oop?
+
+   [PANDAS]
+   Q1: Explain pandas in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used pandas.
+   Q3: What are common mistakes beginners make with pandas?
+
+   [PROBLEM SOLVING]
+   Q1: Explain problem solving in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used problem solving.
+   Q3: What are common mistakes beginners make with problem solving?
+
+   [PROMPT ENGINEERING]
+   Q1: Explain prompt engineering in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used prompt engineering.
+   Q3: What are common mistakes beginners make with prompt engineering?
+
+   [PYTHON]
+   Q1: Explain python in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used python.
+   Q3: What are common mistakes beginners make with python?
+
+   [PYTORCH]
+   Q1: Explain pytorch in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used pytorch.
+   Q3: What are common mistakes beginners make with pytorch?
+
+   [REGRESSION]
+   Q1: Explain regression in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used regression.
+   Q3: What are common mistakes beginners make with regression?
+
+   [SQL]
+   Q1: Explain sql in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used sql.
+   Q3: What are common mistakes beginners make with sql?
+
+   [TENSORFLOW]
+   Q1: Explain tensorflow in simple terms as if I have no background in it.
+   Q2: Walk me through a project or exercise where you used tensorflow.
+   Q3: What are common mistakes beginners make with tensorflow?
+
+
+HR / BEHAVIORAL QUESTIONS:
+   • Tell me about yourself. (Keep it under 90 seconds — education, skills, motivation.)
+   • Why are you interested in this specific role and company?
+   • Describe your most impressive project. Walk me through the problem, your approach, and results.
+   • What is your greatest strength? Give a specific example.
+   • What is your greatest weakness? What are you doing to improve it?
+   • Describe a time you worked under pressure or a tight deadline.
+   • Tell me about a time you collaborated with a team. What was your role?
+   • Where do you see yourself in 3 years?
+   • Why should we select you over other candidates?
+   • What questions do you have for us?
+
+
+KNOWLEDGE BASE–INSPIRED QUESTIONS:
+(Generated from your course slides and interview notes)
+
+   From interview_tips.txt:
+   Q: How would you explain this concept in an interview: 'KNOWLEDGE BASE: Interview Preparation Guide...'
+   Q: How would you explain this concept in an interview: 'Source: Career Services Slides + Job Fair Handout...'
+   Q: How would you explain this concept in an interview: 'Use STAR to answer "Tell me about a time when..." questions:...'
+   Q: How would you explain this concept in an interview: 'SITUATION: Set the context. Where were you? What was happening?...'
+   Q: How would you explain this concept in an interview: 'TASK: What was your responsibility or challenge?...'
+
+   From ml_basics.txt:
+   Q: How would you explain this concept in an interview: 'Source: Agentic AI Course Slides + Self Notes...'
+   Q: How would you explain this concept in an interview: 'Model is trained on labeled data (input-output pairs)...'
+   Q: How would you explain this concept in an interview: 'Goal: learn a mapping from inputs to outputs...'
+   Q: How would you explain this concept in an interview: 'Examples: email spam detection, house price prediction, image classification...'
+   Q: How would you explain this concept in an interview: 'Common algorithms: Linear Regression, Logistic Regression, Decision Trees, SVM, ...'
+
+
+INTERVIEW ANSWER HINTS (from KB):
+   💡 Use the STAR method (Situation, Task, Action, Result) for behavioral questions.
+      Practice one STAR story per project you want to highlight.
+   💡 If asked about overfitting: mention the bias-variance tradeoff — shows depth.
+   💡 Mentioning cross-validation (k-fold) in any ML question signals solid fundamentals.
+
+

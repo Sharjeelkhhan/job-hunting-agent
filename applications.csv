@@ -1,0 +1,4 @@
+application_id,company,role,source,status,applied_date,interview_date,follow_up_date,next_action,notes
+APP-001,NexaCore Technologies,Junior AI Engineer Intern,LinkedIn,Interview Scheduled,2026-04-25,2026-05-03,2026-05-06,"Revise Python OOP, ML basics, prepare project walkthroughs",Resume tailored — emphasized GitHub projects and SQL experience
+APP-002,Insightful Analytics Co.,Data Analyst Intern,Rozee.pk,Applied,2026-04-28,,2026-05-05,"Improve pandas skills, prepare data visualization examples",Submitted portfolio with grade analysis project
+APP-003,DataBridge Pvt. Ltd.,ML Research Intern,WhatsApp,Not Applied,,,,"Complete ML course module, tailor resume, then apply",Requires TensorFlow — need to study before applying

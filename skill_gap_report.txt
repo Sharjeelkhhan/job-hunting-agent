@@ -1,0 +1,62 @@
+
+════════════════════════════════════════════════════════════
+  SKILL GAP REPORT — data_analyst_intern.txt
+════════════════════════════════════════════════════════════
+Match Score: 32.9%
+
+✅ STRONG MATCHES (confidence ≥ 60%):
+   • python                 [█████████░] 90%  (Proficient)
+
+⚠️  PARTIAL MATCHES (low confidence — needs strengthening):
+   • communication          Confidence: 35%  (Mentioned)
+   • data visualization     Confidence: 35%  (Mentioned)
+   • jupyter                Confidence: 45%  (Mentioned)
+   • matplotlib             Confidence: 45%  (Mentioned)
+   • numpy                  Confidence: 40%  (Basic)
+   • pandas                 Confidence: 55%  (Mentioned)
+   • problem solving        Confidence: 45%  (Mentioned)
+   • sql                    Confidence: 40%  (Basic)
+   • statistics             Confidence: 45%  (Mentioned)
+
+❌ MISSING SKILLS (not found in resume):
+   • cv
+   • data preprocessing
+   • excel
+   • power bi
+   • seaborn
+   • tableau
+
+
+
+════════════════════════════════════════════════════════════
+  SKILL GAP REPORT — junior_ai_engineer.txt
+════════════════════════════════════════════════════════════
+Match Score: 34.2%
+
+✅ STRONG MATCHES (confidence ≥ 60%):
+   • python                 [█████████░] 90%  (Proficient)
+
+⚠️  PARTIAL MATCHES (low confidence — needs strengthening):
+   • communication          Confidence: 35%  (Mentioned)
+   • jupyter                Confidence: 45%  (Mentioned)
+   • llm                    Confidence: 35%  (Mentioned)
+   • machine learning       Confidence: 35%  (Mentioned)
+   • numpy                  Confidence: 40%  (Basic)
+   • pandas                 Confidence: 55%  (Mentioned)
+   • problem solving        Confidence: 45%  (Mentioned)
+   • sql                    Confidence: 40%  (Basic)
+
+❌ MISSING SKILLS (not found in resume):
+   • api
+   • classification
+   • data preprocessing
+   • deep learning
+   • fastapi
+   • feature engineering
+   • flask
+   • prompt engineering
+   • pytorch
+   • regression
+   • tensorflow
+
+

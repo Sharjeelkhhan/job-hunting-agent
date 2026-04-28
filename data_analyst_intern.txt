@@ -1,0 +1,43 @@
+POSITION: Data Analyst Intern
+COMPANY: Insightful Analytics Co.
+LOCATION: Islamabad / Remote
+POSTED: April 2026
+SOURCE: Rozee.pk
+
+--- JOB DESCRIPTION ---
+
+Insightful Analytics Co. is hiring a Data Analyst Intern to help our clients make data-driven decisions.
+If you love turning raw numbers into business stories, this role is for you.
+
+RESPONSIBILITIES:
+- Clean, transform, and analyze datasets using Python and Excel
+- Create data visualizations and dashboards using matplotlib, seaborn, or Power BI
+- Write SQL queries to extract and join data from relational databases
+- Perform basic statistical analysis to uncover trends and patterns
+- Prepare reports and presentations for non-technical stakeholders
+- Apply problem solving to identify anomalies and outliers in data
+- Maintain documentation of analysis processes
+
+REQUIRED SKILLS:
+- Python programming with strong pandas skills for data manipulation
+- Excel (pivot tables, VLOOKUP, advanced formulas)
+- SQL for data extraction (SELECT, JOIN, GROUP BY, subqueries)
+- Data visualization using matplotlib or seaborn
+- Basic statistics (mean, median, standard deviation, correlation)
+- Communication skills to present data insights clearly
+- Attention to detail and problem solving mindset
+
+PREFERRED:
+- Exposure to Power BI or Tableau
+- Familiarity with data preprocessing techniques
+- Experience with numpy for numerical computation
+- Jupyter Notebook workflows
+
+COMPENSATION:
+- PKR 25,000/month stipend
+- Remote-friendly with weekly syncs
+- Portfolio-building opportunity with real client data
+
+HOW TO APPLY:
+Submit your CV and one sample analysis project to jobs@insightful.pk
+Deadline: May 10, 2026

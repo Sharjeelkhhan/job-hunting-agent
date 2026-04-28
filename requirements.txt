@@ -1,0 +1,9 @@
+# CareerCompass Job-Hunting Agent — Dependencies
+# Standard library only — no external packages required for the base version.
+# Uncomment below if you implement PDF reading or the Streamlit dashboard.
+
+# pdfplumber>=0.10.0          # PDF text extraction
+# python-docx>=1.1.0          # DOCX resume reading
+# streamlit>=1.33.0           # Web dashboard UI
+# fpdf2>=2.7.9                # Export reports as PDF
+# openai>=1.0.0               # Optional LLM API integration

@@ -1,0 +1,103 @@
+
+════════════════════════════════════════════════════════════
+  TAILORED RESUME SUGGESTIONS — data_analyst_intern.txt
+════════════════════════════════════════════════════════════
+QUICK WINS — Add these to your resume immediately:
+   • You mention 'communication' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied communication to process and analyze [dataset/project].'
+   • You mention 'data visualization' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied data visualization to process and analyze [dataset/project].'
+   • You mention 'jupyter' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied jupyter to process and analyze [dataset/project].'
+   • You mention 'matplotlib' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied matplotlib to process and analyze [dataset/project].'
+   • You mention 'numpy' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied numpy to process and analyze [dataset/project].'
+   • You mention 'pandas' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied pandas to process and analyze [dataset/project].'
+   • You mention 'problem solving' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied problem solving to process and analyze [dataset/project].'
+   • You mention 'sql' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied sql to process and analyze [dataset/project].'
+   • You mention 'statistics' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied statistics to process and analyze [dataset/project].'
+
+SKILL GAPS — Add before applying:
+   • cv: Search 'learn cv for beginners'
+   • data preprocessing: Search 'learn data preprocessing for beginners'
+   • excel: Search 'learn excel for beginners'
+   • power bi: Microsoft Power BI Learning Path (free)
+   • seaborn: Search 'learn seaborn for beginners'
+   • tableau: Search 'learn tableau for beginners'
+
+PROJECT-TO-JD MAPPING:
+   📁 Student Grade Data Analysis Script — Covers 35.3% of JD requirements
+      Skills: jupyter, statistics, python, data visualization, matplotlib, pandas
+   📁 Library Management Database — Covers 17.6% of JD requirements
+      Skills: python, database, sql
+   📁 Smart Calculator App — Covers 5.9% of JD requirements
+      Skills: python
+   📁 Course Registration System — Covers 5.9% of JD requirements
+      Skills: python
+
+SUGGESTED RESUME BULLET UPGRADES:
+   → Developed and deployed a Python-based data pipeline processing 10,000+ records with pandas.
+   → Built end-to-end ML classification model achieving 87% accuracy on test set using scikit-learn.
+   → Implemented GitHub CI/CD workflow with documented README and issue tracking for team project.
+   → Designed normalized SQL database schema with 5 tables; wrote 20+ queries for reporting.
+   → Created data visualization dashboard using matplotlib/seaborn to present insights to stakeholders.
+
+
+
+════════════════════════════════════════════════════════════
+  TAILORED RESUME SUGGESTIONS — junior_ai_engineer.txt
+════════════════════════════════════════════════════════════
+QUICK WINS — Add these to your resume immediately:
+   • You mention 'communication' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied communication to process and analyze [dataset/project].'
+   • You mention 'jupyter' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied jupyter to process and analyze [dataset/project].'
+   • You mention 'llm' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied llm to process and analyze [dataset/project].'
+   • You mention 'machine learning' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied machine learning to process and analyze [dataset/project].'
+   • You mention 'numpy' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied numpy to process and analyze [dataset/project].'
+   • You mention 'pandas' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied pandas to process and analyze [dataset/project].'
+   • You mention 'problem solving' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied problem solving to process and analyze [dataset/project].'
+   • You mention 'sql' weakly. Rewrite your bullet to show HOW you used it.
+     Example: 'Applied sql to process and analyze [dataset/project].'
+
+SKILL GAPS — Add before applying:
+   • api: Search 'learn api for beginners'
+   • classification: Search 'learn classification for beginners'
+   • data preprocessing: Search 'learn data preprocessing for beginners'
+   • deep learning: fast.ai Practical Deep Learning (free)
+   • fastapi: Search 'learn fastapi for beginners'
+   • feature engineering: Search 'learn feature engineering for beginners'
+   • flask: Flask Mega-Tutorial by Miguel Grinberg
+   • prompt engineering: Learn Prompting website (free)
+   • pytorch: Search 'learn pytorch for beginners'
+   • regression: Search 'learn regression for beginners'
+   • tensorflow: Search 'learn tensorflow for beginners'
+
+PROJECT-TO-JD MAPPING:
+   📁 Smart Calculator App — Covers 16.7% of JD requirements
+      Skills: python, github, git, oop
+   📁 Student Grade Data Analysis Script — Covers 12.5% of JD requirements
+      Skills: python, jupyter, pandas
+   📁 Library Management Database — Covers 12.5% of JD requirements
+      Skills: python, database, sql
+   📁 Course Registration System — Covers 12.5% of JD requirements
+      Skills: python, llm, oop
+
+SUGGESTED RESUME BULLET UPGRADES:
+   → Developed and deployed a Python-based data pipeline processing 10,000+ records with pandas.
+   → Built end-to-end ML classification model achieving 87% accuracy on test set using scikit-learn.
+   → Implemented GitHub CI/CD workflow with documented README and issue tracking for team project.
+   → Designed normalized SQL database schema with 5 tables; wrote 20+ queries for reporting.
+   → Created data visualization dashboard using matplotlib/seaborn to present insights to stakeholders.
+
+

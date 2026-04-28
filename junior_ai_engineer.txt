@@ -1,0 +1,45 @@
+POSITION: Junior AI Engineer (Intern / Junior Level)
+COMPANY: NexaCore Technologies
+LOCATION: Lahore, Pakistan (Hybrid)
+POSTED: April 2026
+SOURCE: LinkedIn
+
+--- JOB DESCRIPTION ---
+
+NexaCore Technologies is seeking a motivated Junior AI Engineer to join our growing ML team.
+You will support the development and deployment of intelligent systems across various product lines.
+
+RESPONSIBILITIES:
+- Build and maintain Python-based machine learning pipelines
+- Work with structured data using pandas and SQL databases
+- Support data preprocessing, feature engineering, and model evaluation
+- Collaborate on GitHub-based team projects using version control best practices
+- Assist in prompt engineering for LLM-based products
+- Write clear documentation and present findings to team leads
+- Apply problem solving skills to debug and improve existing models
+
+REQUIRED SKILLS:
+- Proficiency in Python programming
+- Experience with machine learning concepts (supervised learning, classification, regression)
+- SQL knowledge for data querying and basic database operations
+- GitHub / Git for collaborative development
+- Strong communication skills for cross-team collaboration
+- Problem solving and analytical thinking
+- Familiarity with deep learning frameworks (TensorFlow or PyTorch) is a plus
+- OOP principles in Python
+- Jupyter Notebook for exploratory analysis
+- Experience with pandas and numpy
+
+PREFERRED:
+- Basic knowledge of Flask or FastAPI for model serving
+- Understanding of prompt engineering and LLM APIs
+- Exposure to data preprocessing pipelines
+
+WHAT WE OFFER:
+- Stipend: PKR 35,000/month
+- Certificate of internship
+- Mentorship from senior engineers
+- Fast-track to full-time offer for strong performers
+
+HOW TO APPLY:
+Send your resume and GitHub profile link to careers@nexacore.io

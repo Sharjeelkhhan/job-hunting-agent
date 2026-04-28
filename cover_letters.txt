@@ -1,0 +1,72 @@
+
+════════════════════════════════════════════════════════════
+  COVER LETTER — data_analyst_intern.txt
+════════════════════════════════════════════════════════════
+April 28, 2026
+
+Hiring Manager
+Insightful Analytics Co.
+
+Subject: Application for Data Analyst Intern
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Data Analyst Intern position at Insightful Analytics Co.. As a Computer
+Science student with hands-on experience in python, database, I am excited by the opportunity to
+contribute to your team and grow my skills in a real-world engineering environment.
+
+Through my academic projects, I have developed practical skills that align closely with your
+requirements. I built a Student Grade Data Analysis tool using Python and pandas, demonstrating
+my ability to work with structured data and derive actionable insights. My Library Management
+System project involved database design and SQL query writing — skills directly applicable to
+your data-oriented role.
+
+I am a fast learner with a strong problem-solving mindset, as demonstrated by my 40+ solved
+competitive programming challenges. I believe in writing clean, documented code and using GitHub
+for organized collaboration — practices I have maintained across all my academic projects.
+
+I am eager to contribute to Insightful Analytics Co.'s goals and would welcome the opportunity to discuss how
+my background aligns with your needs. Please find my resume and GitHub profile attached.
+
+Thank you for your time and consideration.
+
+Sincerely,
+Ahmed Raza
+
+
+
+════════════════════════════════════════════════════════════
+  COVER LETTER — junior_ai_engineer.txt
+════════════════════════════════════════════════════════════
+April 28, 2026
+
+Hiring Manager
+NexaCore Technologies
+
+Subject: Application for Junior AI Engineer (Intern / Junior Level)
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the Junior AI Engineer (Intern / Junior Level) position at NexaCore Technologies. As a Computer
+Science student with hands-on experience in python, database, github, git, I am excited by the opportunity to
+contribute to your team and grow my skills in a real-world engineering environment.
+
+Through my academic projects, I have developed practical skills that align closely with your
+requirements. I built a Student Grade Data Analysis tool using Python and pandas, demonstrating
+my ability to work with structured data and derive actionable insights. My Library Management
+System project involved database design and SQL query writing — skills directly applicable to
+your data-oriented role.
+
+I am a fast learner with a strong problem-solving mindset, as demonstrated by my 40+ solved
+competitive programming challenges. I believe in writing clean, documented code and using GitHub
+for organized collaboration — practices I have maintained across all my academic projects.
+
+I am eager to contribute to NexaCore Technologies's goals and would welcome the opportunity to discuss how
+my background aligns with your needs. Please find my resume and GitHub profile attached.
+
+Thank you for your time and consideration.
+
+Sincerely,
+Ahmed Raza
+
+

@@ -1,0 +1,104 @@
+KNOWLEDGE BASE: Machine Learning Basics
+Source: Agentic AI Course Slides + Self Notes
+Last Updated: April 2026
+
+=== SUPERVISED vs UNSUPERVISED LEARNING ===
+
+SUPERVISED LEARNING:
+- Model is trained on labeled data (input-output pairs)
+- Goal: learn a mapping from inputs to outputs
+- Examples: email spam detection, house price prediction, image classification
+- Common algorithms: Linear Regression, Logistic Regression, Decision Trees, SVM, Random Forest
+- Key concept: we know the correct answer during training
+
+UNSUPERVISED LEARNING:
+- Model is trained on unlabeled data
+- Goal: discover hidden patterns or structure in data
+- Examples: customer segmentation, anomaly detection, topic modeling
+- Common algorithms: K-Means Clustering, DBSCAN, PCA, Autoencoders
+- Key concept: no predefined correct answer
+
+SEMI-SUPERVISED LEARNING:
+- Mix of labeled and unlabeled data
+- Useful when labeling data is expensive
+
+=== TRAIN / TEST / VALIDATION SPLIT ===
+
+Why we split:
+- Training set: model learns from this (typically 70-80%)
+- Validation set: tune hyperparameters, detect overfitting (10-15%)
+- Test set: final unbiased evaluation (10-20%)
+
+Best practices:
+- Always shuffle data before splitting (unless time-series)
+- Use stratified split for imbalanced datasets
+- Never use test set during training or tuning
+- Cross-validation (k-fold) for small datasets
+
+Code concept:
+from sklearn.model_selection import train_test_split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+=== OVERFITTING AND UNDERFITTING ===
+
+OVERFITTING:
+- Model learns training data too well, including noise
+- High accuracy on training, low accuracy on test
+- Symptoms: very low training loss, high validation loss
+- Solutions:
+  * Add more training data
+  * Reduce model complexity
+  * Use Dropout (neural networks)
+  * Regularization (L1/L2)
+  * Early stopping
+  * Cross-validation
+
+UNDERFITTING:
+- Model is too simple to capture patterns
+- Low accuracy on both training and test
+- Solutions:
+  * Increase model complexity
+  * Add more features
+  * Train longer
+  * Reduce regularization
+
+The Bias-Variance Tradeoff:
+- High bias = underfitting
+- High variance = overfitting
+- Goal: find the sweet spot
+
+=== MODEL EVALUATION METRICS ===
+
+CLASSIFICATION METRICS:
+- Accuracy: (TP + TN) / Total — misleading on imbalanced data
+- Precision: TP / (TP + FP) — "Of all predicted positives, how many were right?"
+- Recall: TP / (TP + FN) — "Of all actual positives, how many did we catch?"
+- F1 Score: harmonic mean of Precision and Recall — best for imbalanced classes
+- ROC-AUC: measures model's ability to distinguish between classes
+
+REGRESSION METRICS:
+- MAE (Mean Absolute Error): average of absolute differences
+- MSE (Mean Squared Error): penalizes large errors more
+- RMSE: square root of MSE, same units as target
+- R² Score: proportion of variance explained (1.0 = perfect)
+
+=== FEATURE ENGINEERING ===
+
+- Normalization / Standardization: scale features to same range
+- One-Hot Encoding: convert categorical variables to binary
+- Handling Missing Values: mean/median imputation, drop rows, use model-based imputation
+- Feature Selection: remove irrelevant/redundant features
+- PCA: dimensionality reduction while preserving variance
+
+=== COMMON ML INTERVIEW TOPICS ===
+
+1. What is the difference between classification and regression?
+2. Explain the bias-variance tradeoff.
+3. What happens when you have imbalanced classes?
+4. How do you choose between precision and recall?
+5. What is cross-validation and why use it?
+6. Explain gradient descent.
+7. What is regularization? Difference between L1 and L2?
+8. How does a decision tree split nodes?
+9. What is the curse of dimensionality?
+10. Difference between bagging and boosting?

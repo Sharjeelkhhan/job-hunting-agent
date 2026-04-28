@@ -1,0 +1,38 @@
+
+════════════════════════════════════════════════════════════
+  CAREERCOMPASS — FINAL AGENT REPORT
+════════════════════════════════════════════════════════════
+Generated: 2026-04-28 08:22:02
+Job analyzed: junior_ai_engineer.txt
+Overall match score: 34.2%
+
+SKILLS DETECTED IN YOUR RESUME:
+   python                 █████████  90%  [Proficient]
+   git                    ███████    70%  [Mentioned]
+   oop                    ███████    70%  [Mentioned]
+   database               ██████     65%  [Mentioned]
+   github                 ██████     65%  [Mentioned]
+   pandas                 █████      55%  [Mentioned]
+   statistics             ████       45%  [Mentioned]
+   problem solving        ████       45%  [Mentioned]
+   jupyter                ████       45%  [Mentioned]
+   matplotlib             ████       45%  [Mentioned]
+   sqlite                 ████       40%  [Basic]
+   sql                    ████       40%  [Basic]
+   numpy                  ████       40%  [Basic]
+   llm                    ███        35%  [Mentioned]
+   css                    ███        35%  [Mentioned]
+   communication          ███        35%  [Mentioned]
+   html                   ███        35%  [Mentioned]
+   teamwork               ███        35%  [Mentioned]
+   machine learning       ███        35%  [Mentioned]
+   data visualization     ███        35%  [Mentioned]
+
+JD REQUIRED SKILLS: api, classification, communication, data preprocessing, database, deep learning, fastapi, feature engineering, flask, git, github, jupyter, llm, machine learning, numpy, oop, pandas, problem solving, prompt engineering, python, pytorch, regression, sql, tensorflow
+Matched (strong): 5 | Partial: 8 | Missing: 11
+
+RECOMMENDATION:
+  🔧 Low match. Significant skill building needed — target easier roles first.
+
+See individual report files in outputs/ for full details.
+See tracker/ for application status and reminders.
